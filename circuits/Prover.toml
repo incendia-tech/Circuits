@@ -1,0 +1,21 @@
+# Prover inputs for vote circuit (Noir)
+# Replace with real field values. Arrays: mt_path_elements = [f1, f2], mt_path_indices = [0 or 1, 0 or 1]
+
+secret = "19235864349716056414926302691020487462430576368288034661702041636455528532422"
+random_secret = "3351446033974358067"
+blinding_factor = "3351446033974358067"
+vote_val = "1"
+revote_val = "0"
+voting_block_hash = "0"
+
+mt_leaf = "0"
+mt_path_elements = ["0", "0"]
+mt_path_indices = ["0", "0"]
+
+ceremony_id = "13992170568827286817"
+nullifier = "0"
+vote = "1"
+revote = "0"
+mt_root = "0"
+
+address = "0"
